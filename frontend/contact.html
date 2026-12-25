@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Ember and Oak or find our opening hours and location.">
+  <title>Contact | Ember & Oak</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="nav container" aria-label="Primary navigation"><a class="brand" href="index.html"><span class="brand-mark">E</span><span>EMBER &amp; OAK</span></a><button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="gallery.html">Gallery</a><a class="active" href="contact.html">Contact</a><a class="nav-reserve" href="reservations.html">Reserve a Table</a></div></nav></header>
+  <main>
+    <section class="page-hero" style="background-image:url('assets/images/restaurant.jpg')"><div class="container page-hero__content"><p class="eyebrow">Find Your Way Here</p><h1>Get in touch.</h1></div></section>
+    <section class="section"><div class="container contact-layout">
+      <aside class="reveal"><p class="eyebrow">Visit Ember &amp; Oak</p><h2>We’re close to the hearth.</h2><p>For general enquiries, private dining or media conversations, send us a note and our team will respond during opening hours.</p><div class="contact-details">
+        <div class="contact-detail"><span>Address</span><strong>18 Hearth Street<br>Oak District</strong></div>
+        <div class="contact-detail"><span>Telephone</span><strong>(555) 014-2846</strong></div>
+        <div class="contact-detail"><span>Email</span><strong>hello@emberandoak.com</strong></div>
+        <div class="contact-detail"><span>Opening Hours</span><strong>Mon—Sat · 5 PM—Late<br>Sunday · 4 PM—9 PM</strong></div>
+      </div></aside>
+      <form class="form-card reveal" data-api-form data-api-endpoint="/contact" novalidate>
+        <div class="form-grid">
+          <div class="form-group"><label for="contact-name">Name</label><input class="form-control" id="contact-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="form-group"><label for="contact-email">Email</label><input class="form-control" id="contact-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="form-group form-group--full"><label for="contact-phone">Phone <span class="text-muted">(optional)</span></label><input class="form-control" id="contact-phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div class="form-group form-group--full"><label for="contact-subject">Subject</label><select class="form-control" id="contact-subject" name="subject" required><option value="">Choose a topic</option><option>General enquiry</option><option>Private dining</option><option>Media request</option><option>Feedback</option></select></div>
+          <div class="form-group form-group--full"><label for="contact-message">Message</label><textarea class="form-control" id="contact-message" name="message" minlength="10" required></textarea></div>
+          <div class="form-group form-group--full"><button class="btn btn--primary" type="submit">Send Message</button></div>
+        </div>
+      </form>
+    </div>
+    <div class="container map-placeholder reveal" role="img" aria-label="Map location placeholder for Ember and Oak"><div><p class="eyebrow">Our Neighbourhood</p><h2>18 Hearth Street</h2><p>Oak District · Restaurant location</p></div></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark">E</span><span>EMBER &amp; OAK</span></a><p>Season-led fire cooking and warm hospitality.</p></div><div><h3 class="footer-title">Explore</h3><div class="footer-links"><a href="about.html">Our Story</a><a href="menu.html">Menu</a><a href="gallery.html">Gallery</a></div></div><div><h3 class="footer-title">Visit</h3><div class="footer-links"><span>18 Hearth Street</span><span>hello@emberandoak.com</span></div></div><div><h3 class="footer-title">Hours</h3><div class="footer-links"><span>Mon—Thu · 5—10 PM</span><span>Fri—Sat · 5—11 PM</span></div></div></div><div class="container footer-bottom"><span>© 2026 Ember &amp; Oak</span><span>Warm food. Honest hospitality.</span></div></footer>
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

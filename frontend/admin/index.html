@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Ember & Oak | Administration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+  <main>
+    <section class="admin-login" id="login-view">
+      <div class="admin-login__brand">
+        <a class="brand" href="../index.html"><span class="brand-mark">E</span><span>EMBER &amp; OAK</span></a>
+      </div>
+      <form class="admin-login__card" id="login-form">
+        <p class="eyebrow">Restricted Access</p>
+        <h1>Sign in</h1>
+        <div class="form-group">
+          <label for="admin-email">Email</label>
+          <input class="form-control" id="admin-email" name="email" type="email" autocomplete="username" required>
+        </div>
+        <div class="form-group">
+          <label for="admin-password">Password</label>
+          <input class="form-control" id="admin-password" name="password" type="password" autocomplete="current-password" minlength="8" required>
+        </div>
+        <button class="btn btn--primary" type="submit">Access Dashboard</button>
+        <div class="admin-status" id="login-status" role="alert"></div>
+      </form>
+    </section>
+
+    <section class="admin-dashboard" id="dashboard-view" hidden>
+      <aside class="admin-sidebar">
+        <a class="brand" href="../index.html"><span class="brand-mark">E</span><span>EMBER &amp; OAK</span></a>
+        <nav class="admin-nav" aria-label="Admin navigation">
+          <button class="active" type="button" data-admin-tab="reservations">Reservations</button>
+          <button type="button" data-admin-tab="messages">Contact Messages</button>
+        </nav>
+        <button class="admin-logout" id="logout-button" type="button">Sign out</button>
+      </aside>
+      <div class="admin-main">
+        <header class="admin-header">
+          <div><p class="eyebrow">Administration</p><h1 id="admin-title">Reservations</h1></div>
+          <div class="admin-user" id="admin-user"></div>
+        </header>
+        <div class="admin-stats" id="admin-stats"></div>
+        <div class="admin-state" id="admin-state">Loading dashboard…</div>
+        <div class="admin-table-wrap" id="reservations-panel">
+          <table class="admin-table">
+            <thead><tr><th>Guest</th><th>Date &amp; Time</th><th>Party</th><th>Contact</th><th>Status</th></tr></thead>
+            <tbody id="reservations-body"></tbody>
+          </table>
+        </div>
+        <div class="admin-table-wrap" id="messages-panel" hidden>
+          <table class="admin-table">
+            <thead><tr><th>Sender</th><th>Subject</th><th>Message</th><th>Received</th><th>Status</th></tr></thead>
+            <tbody id="messages-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="../js/config.js" defer></script>
+  <script src="admin.js" defer></script>
+</body>
+</html>

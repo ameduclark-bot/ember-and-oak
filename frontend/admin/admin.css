@@ -1,0 +1,59 @@
+.admin-body { min-height: 100vh; background: #efeadf; }
+.admin-login { min-height: 100vh; display: grid; place-items: center; position: relative; background: linear-gradient(rgba(20,39,31,0.82), rgba(20,39,31,0.82)), url("../assets/images/restaurant.jpg") center / cover; }
+.admin-login__brand { position: absolute; top: 28px; left: 32px; color: var(--white); }
+.admin-login__card { width: min(calc(100% - 32px), 440px); display: grid; gap: 18px; padding: 42px; background: var(--ivory); box-shadow: 0 24px 70px rgba(0,0,0,0.24); }
+.admin-login__card h1 { margin: -10px 0 8px; font-size: 3.5rem; }
+.admin-login__card .eyebrow { margin: 0; }
+.admin-status { display: none; min-height: 44px; align-items: center; border-left: 3px solid #a33c31; padding: 10px 12px; color: #743128; background: #f7ede8; }
+.admin-status.is-visible { display: flex; }
+.admin-status.is-success { border-left-color: #4d7656; color: #31583a; background: #edf4ed; }
+
+.admin-dashboard { min-height: 100vh; display: grid; grid-template-columns: 260px 1fr; }
+.admin-sidebar { display: flex; flex-direction: column; padding: 28px 24px; background: var(--forest-dark); color: var(--white); }
+.admin-sidebar .brand { font-size: 1.12rem; }
+.admin-nav { display: grid; gap: 6px; margin-top: 64px; }
+.admin-nav button { border: 0; border-left: 2px solid transparent; padding: 13px 12px; background: transparent; color: rgba(255,255,255,0.68); text-align: left; }
+.admin-nav button.active { border-left-color: #eab18e; background: rgba(255,255,255,0.06); color: var(--white); }
+.admin-logout { margin-top: auto; border: 1px solid rgba(255,255,255,0.24); padding: 12px; background: transparent; color: var(--white); }
+
+.admin-main { min-width: 0; padding: 44px; }
+.admin-header { display: flex; align-items: end; justify-content: space-between; margin-bottom: 28px; }
+.admin-header h1 { font-size: 3.5rem; }
+.admin-header .eyebrow { margin-bottom: 4px; }
+.admin-user { color: var(--muted); font-size: 0.85rem; }
+.admin-stats { display: grid; grid-template-columns: repeat(4, minmax(140px, 1fr)); gap: 14px; margin-bottom: 24px; }
+.admin-stat { border: 1px solid var(--border); padding: 18px; background: var(--ivory); }
+.admin-stat strong { display: block; color: var(--forest); font-family: var(--serif); font-size: 2.2rem; line-height: 1; }
+.admin-stat span { color: var(--muted); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+.admin-state { display: none; margin-bottom: 18px; border: 1px solid var(--border); padding: 24px; background: var(--ivory); text-align: center; }
+.admin-state.is-visible { display: block; }
+.admin-state.is-error { border-left: 3px solid #a33c31; color: #743128; text-align: left; }
+.admin-table-wrap { overflow-x: auto; border: 1px solid var(--border); background: var(--ivory); }
+.admin-table { width: 100%; border-collapse: collapse; min-width: 820px; }
+.admin-table th, .admin-table td { border-bottom: 1px solid var(--border); padding: 15px 14px; text-align: left; vertical-align: top; }
+.admin-table th { background: #f7f2e8; color: var(--muted); font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.admin-table td { font-size: 0.82rem; }
+.admin-table select { max-width: 150px; min-height: 38px; border: 1px solid var(--border); padding: 6px 8px; background: var(--white); }
+.admin-message-preview { max-width: 280px; }
+
+@media (max-width: 900px) {
+  .admin-dashboard { grid-template-columns: 1fr; }
+  .admin-sidebar { position: relative; min-height: 92px; flex-direction: row; align-items: center; }
+  .admin-nav { display: flex; margin: 0 0 0 auto; }
+  .admin-nav button { border-left: 0; border-bottom: 2px solid transparent; }
+  .admin-nav button.active { border-bottom-color: #eab18e; }
+  .admin-logout { margin: 0 0 0 12px; }
+  .admin-stats { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 620px) {
+  .admin-sidebar { align-items: flex-start; flex-wrap: wrap; gap: 16px; padding: 20px 16px; }
+  .admin-nav { width: 100%; margin: 0; order: 2; }
+  .admin-nav button { flex: 1; text-align: center; }
+  .admin-logout { margin-left: auto; }
+  .admin-main { padding: 28px 16px; }
+  .admin-header { align-items: flex-start; }
+  .admin-header h1 { font-size: 2.7rem; }
+  .admin-user { display: none; }
+  .admin-stats { grid-template-columns: 1fr 1fr; }
+}
